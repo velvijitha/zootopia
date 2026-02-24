@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>ZPD Case Archive</title>
+<link rel="stylesheet" href="zootopia.css">
+</head>
+<body>
+
+<header class="header">
+  <img src="download.png" alt="ZPD Logo" class="logo">
+  <h1>Zootopia Police Department</h1>
+  <h2>Cold Case Archives</h2>
+</header>
+
+<section class="table-head">
+  <span>ID</span>
+  <span>District</span>
+  <span>Species</span>
+  <span>Detective</span>
+  <span>Status</span>
+</section>
+
+<main id="caseList"></main>
+
+<div id="viewer" class="viewer">
+  <button id="backBtn">← Back</button>
+  <div id="viewerContent"></div>
+</div>
+
+
+<button id="addBtn">+</button>
+
+
+<div id="addModal" class="modal">
+  <div class="modal-content portrait">
+    <h2>Add New Case</h2>
+    <label>District</label>
+    <select id="newDistrict" required>
+  <option value="">Select District</option>
+  <option>Sahara Square</option>
+  <option>Tundratown</option>
+  <option>Rainforest District</option>
+  <option>Polar Strait</option>
+  <option>Marshlands</option>
+  <option>Downtown</option>
+  <option>Meadowlands</option>
+  <option>Savanna Central</option>
+  <option>Bayou Blue</option>
+  <option>Canyonlands</option>
+  <option>Little Rodentia</option>
+  <option>Canal District</option>
+  <option>Outback Island</option>
+  <option>Nocturnal District</option>
+</select>
+
+    <label>Species</label>
+    <select id="newSpecies" required>
+  <option value="">Select Species</option>
+
+  <option>Fox</option>
+  <option>Wolf</option>
+  <option>Lion</option>
+  <option>Tiger</option>
+  <option>Leopard</option>
+  <option>Panther</option>
+  <option>Jaguar</option>
+  <option>Cheetah</option>
+  <option>Hyena</option>
+  <option>Bear</option>
+  <option>Polar Bear</option>
+  <option>Grizzly Bear</option>
+  <option>Otter</option>
+
+  
+  <option>Rabbit</option>
+  <option>Sheep</option>
+  <option>Goat</option>
+  <option>Deer</option>
+  <option>Moose</option>
+  <option>Elk</option>
+  <option>Buffalo</option>
+  <option>Yak</option>
+  <option>Elephant</option>
+  <option>Rhinoceros</option>
+  <option>Hippopotamus</option>
+  <option>Giraffe</option>
+  <option>Zebra</option>
+  <option>Camel</option>
+
+  
+  <option>Mouse</option>
+  <option>Rat</option>
+  <option>Hamster</option>
+  <option>Gerbil</option>
+  <option>Lemming</option>
+  <option>Squirrel</option>
+  <option>Chipmunk</option>
+  <option>Beaver</option>
+  <option>Prairie Dog</option>
+
+  
+  <option>Sloth</option>
+  <option>Armadillo</option>
+  <option>Pangolin</option>
+  <option>Badger</option>
+  <option>Skunk</option>
+  <option>Raccoon</option>
+  <option>Weasel</option>
+  <option>Ferret</option>
+
+</select>
+
+    <label>Detective</label>
+    <select id="newDetective" required>
+  <option value="">Select Detective</option>
+  <option>Judy Hopps</option>
+  <option>Nick Wilde</option>
+  <option>Chief Bogo</option>
+  <option>Benjamin Clawhauser</option>
+  <option>McHorn</option>
+  <option>Fangmeyer</option>
+  <option>Grizzoli</option>
+  <option>Andersen</option>
+  <option>Jackson</option>
+  <option>Rhinowitz</option>
+</select>
+
+    <label>Status</label>
+    <select id="newStatus">
+      <option>Cold</option>
+      <option>Active</option>
+      <option>Closed</option>
+    </select>
+    <label>Overview</label>
+    <textarea id="newOverview" placeholder="Write a brief overview..." required></textarea>
+    <label>Images (comma separated URLs)</label>
+    <input id="newImages" placeholder="images/example1.jpg, images/example2.jpg" required>
+    
+    <div class="modal-actions">
+      <button id="saveNewCase">Save Case</button>
+      <button id="cancelNewCase">Cancel</button>
+    </div>
+  </div>
+</div>
+
+<script src="zootopia.js"></script>
+</body>
+</html>

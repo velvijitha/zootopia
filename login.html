@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>ZPD Secure Login</title>
+  <link rel="stylesheet" href="login.css">
+</head>
+<body>
+
+<div class="login-container">
+  <h1>ZPD CASE ARCHIVE</h1>
+  <h3>Secure Access Portal</h3>
+
+  <select id="role">
+    <option value="">Select Role</option>
+    <option value="admin">Administrator</option>
+    <option value="citizen">Citizen</option>
+  </select>
+
+  <input type="password" id="password" placeholder="Password">
+
+  <button onclick="login()">LOGIN</button>
+
+  <p class="hint">
+    Admin Password: <b>admin123</b><br>
+    Citizen Password: <b>citizen123</b>
+  </p>
+</div>
+
+<script src="login.js"></script>
+</body>
+</html>
