@@ -32,10 +32,11 @@ The ZPD Case Archive provides an interactive interface for accessing investigati
 ```text
 zootopia-main/
 │
-├── index.html
+├── README.md
 ├── login.html
 ├── login.css
 ├── login.js
+├── zootopia.html
 ├── zootopia.css
 ├── zootopia.js
 └── download.png
